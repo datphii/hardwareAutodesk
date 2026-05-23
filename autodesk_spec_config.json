@@ -1,0 +1,114 @@
+{
+  "config_version": "1.0.0",
+  "last_updated": "2026-05-23",
+  "software_requirements": {
+    "AutoCAD": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 10 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 10 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 10 },
+        "recommended": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 10 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 12 },
+        "recommended": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 12 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 12, "storage_gb": 15 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.2, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 15 }
+      }
+    },
+    "Inventor": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 40 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 64, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 40 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 40 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 64, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 40 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 50 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 64, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 50 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 50 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.3, "ram_gb": 64, "gpu_vram_gb": 12, "gpu_directx": 12, "storage_gb": 50 }
+      }
+    },
+    "Revit": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 30 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 30 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 30 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 30 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 40 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 64, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 40 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 40 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.3, "ram_gb": 64, "gpu_vram_gb": 12, "gpu_directx": 12, "storage_gb": 40 }
+      }
+    },
+    "Civil_3D": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 20 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 20 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 22 },
+        "recommended": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 22 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 25 },
+        "recommended": { "os": ["Windows 10 64-bit v22H2", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 25 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 12, "storage_gb": 30 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.2, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 30 }
+      }
+    },
+    "Navisworks": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 15 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 12, "storage_gb": 15 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 8, "gpu_vram_gb": 1, "gpu_directx": 11, "storage_gb": 15 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 12, "storage_gb": 15 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 20 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.0, "ram_gb": 32, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 20 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 12, "storage_gb": 20 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.2, "ram_gb": 32, "gpu_vram_gb": 6, "gpu_directx": 12, "storage_gb": 20 }
+      }
+    },
+    "Infraworks": {
+      "2024": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 16 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.5, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 11, "storage_gb": 50 }
+      },
+      "2025": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 2, "gpu_directx": 11, "storage_gb": 16 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.5, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 11, "storage_gb": 50 }
+      },
+      "2026": {
+        "minimum": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 2.5, "ram_gb": 16, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 20 },
+        "recommended": { "os": ["Windows 10 64-bit", "Windows 11"], "cpu_speed_ghz": 3.6, "ram_gb": 32, "gpu_vram_gb": 8, "gpu_directx": 12, "storage_gb": 60 }
+      },
+      "2027": {
+        "minimum": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 2.8, "ram_gb": 16, "gpu_vram_gb": 4, "gpu_directx": 12, "storage_gb": 25 },
+        "recommended": { "os": ["Windows 11 64-bit"], "cpu_speed_ghz": 3.8, "ram_gb": 32, "gpu_vram_gb": 12, "gpu_directx": 12, "storage_gb": 60 }
+      }
+    }
+  }
+}
