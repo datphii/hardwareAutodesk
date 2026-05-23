@@ -1,6 +1,55 @@
 {
-  "config_version": "1.0.0",
+  "config_version": "1.1.0",
   "last_updated": "2026-05-23",
+  "network_requirements": {
+    "ports": [80, 443],
+    "protocols": ["TLS 1.2", "TLS 1.3"],
+    "endpoints": [
+      {
+        "category": "Authentication_SSO",
+        "description": "Xác thực danh tính người dùng và Single Sign-On (SSO)",
+        "urls": [
+          "*.autodesk.com",
+          "accounts.autodesk.com",
+          "auth.autodesk.com",
+          "native.auth.autodesk.com",
+          "profile.autodesk.com",
+          "api.userprofile.autodesk.com",
+          "signin.autodesk.com"
+        ]
+      },
+      {
+        "category": "Licensing_Entitlement",
+        "description": "Kiểm tra bản quyền và giấy phép phần mềm Desktop",
+        "urls": [
+          "access.clic.autodesk.com",
+          "clm.clic.autodesk.com",
+          "registeronce.autodesk.com",
+          "developer.api.autodesk.com"
+        ]
+      },
+      {
+        "category": "Third_Party_Certificates",
+        "description": "Kiểm tra chứng chỉ bảo mật. Rất hay bị chặn bởi HTTPS Inspection của Firewall",
+        "urls": [
+          "*.symcb.com",
+          "*.symcd.com",
+          "*.digicert.com",
+          "*.amazontrust.com",
+          "*.geotrust.com",
+          "crl.microsoft.com"
+        ]
+      },
+      {
+        "category": "Features_Telemetry",
+        "description": "Tải các cờ tính năng (Feature Toggles) và dịch vụ nền",
+        "urls": [
+          "*.launchdarkly.com",
+          "api.autodesk.com"
+        ]
+      }
+    ]
+  },
   "software_requirements": {
     "AutoCAD": {
       "2024": {
